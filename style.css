@@ -1,0 +1,21 @@
+{
+font-size:30px;
+font-weight:500;
+}
+
+h3{
+    color: blueviolet;
+}
+
+h4{
+    color:rgb(33, 255, 25);
+}
+.myclass{
+    color: orangered;
+}
+#myid{
+    color: maroon;
+}
+h5{
+    color: rgb(0, 255, 13);
+}
